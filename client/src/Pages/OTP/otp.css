@@ -1,0 +1,44 @@
+.otp-container {
+  width: 350px;
+  margin: 10vh auto;
+  padding: 2rem;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.otp-container h2 {
+  margin-bottom: 10px;
+}
+
+.otp-container p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.otp-container input {
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+  letter-spacing: 5px;
+  text-align: center;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+  margin-bottom: 20px;
+}
+
+.otp-container button {
+  width: 100%;
+  padding: 10px;
+  background: #1a73e8;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.otp-container button:hover {
+  background: #155fc4;
+}

@@ -1,0 +1,35 @@
+/* src/Pages/VideoCall/VideoCall.css */
+.video-call-container {
+  padding: 1rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.controls input {
+  padding: 0.5rem;
+}
+
+.videos {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.video-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.video-box video {
+  width: 360px;
+  height: 200px;
+  background: #000;
+  border-radius: 8px;
+  object-fit: cover;
+}
