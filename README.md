@@ -1,70 +1,119 @@
-# Getting Started with Create React App
+# YouTube Clone
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack YouTube clone project built with **React (frontend)** and **Node.js/Express (backend)**.
+This project implements core YouTube features like video upload, watch history, likes, comments and premium plans.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+* User authentication (Sign Up / Login)
+* Video upload and playback
+* Like / Dislike videos
+* Watch Later feature
+* View history tracking
+* Search videos
+* Premium subscription plans
+* Comment system
+* Video sharing
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Tech Stack
 
-### `npm test`
+* **Frontend:** React, HTML, CSS, JavaScript, React
+* **Backend:** Node.js, Express, MongoDB
+* **Other:** JWT Authentication, Axios, Multer for file uploads
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Clone the repository:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+git clone https://github.com/ChadubulaVani/youtube-clone.git
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. Navigate to the project folder:
 
-### `npm run eject`
+```bash
+cd youtube-clone
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+3. Install backend dependencies:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+cd Server
+npm install
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+4. Install frontend dependencies:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+cd ../client
+npm install
+```
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Project Structure
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+youtube-clone/
+│
+├─ client/             # React frontend
+│   ├─ public/
+│   ├─ src/
+│   ├─ package.json
+│   └─ ...
+│
+├─ Server/             # Node.js backend
+│   ├─ Controllers/
+│   ├─ Models/
+│   ├─ Routes/
+│   ├─ uploads/
+│   ├─ package.json
+│   └─ ...
+│
+├─ .gitignore
+└─ README.md
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Usage
 
-### Analyzing the Bundle Size
+1. Run the backend server:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+cd Server
+npm start
+```
 
-### Making a Progressive Web App
+2. Run the frontend:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+cd ../client
+npm start
+```
 
-### Advanced Configuration
+3. Open your browser at `http://localhost:3000` to access the app.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## Live Link
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+GitHub Repository:
+**[https://github.com/ChadubulaVani/youtube-clone](https://github.com/ChadubulaVani/youtube-clone)**
 
-### `npm run build` fails to minify
+> (Currently not hosted live; run locally to test the app)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## Author
+
+**Chadubula Vani**
+
+* GitHub: [https://github.com/ChadubulaVani](https://github.com/ChadubulaVani)
+* Email: *chadubula.vani@gmail.com*
