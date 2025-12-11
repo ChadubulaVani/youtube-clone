@@ -42,3 +42,12 @@ yarn.lock
 # Screenshots & demos (keep them if you want to push)
 # /screenshots/
 # /demos/
+
+# Ignore all video files
+*.mp4
+
+# Ignore server uploaded videos
+Server/uploads/
+
+# Ignore client video files
+client/src/**/*.mp4
