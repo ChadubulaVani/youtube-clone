@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/youtube-clone/static/css/main.d5a05241.css",
+    "main.js": "/youtube-clone/static/js/main.b745f7fe.js",
+    "static/js/453.419a5d54.chunk.js": "/youtube-clone/static/js/453.419a5d54.chunk.js",
+    "static/media/vid.mp4": "/youtube-clone/static/media/vid.2c92d01256c8f29e1b68.mp4",
+    "static/media/logo.ico": "/youtube-clone/static/media/logo.b67f14ee37ce09e93c81.ico",
+    "index.html": "/youtube-clone/index.html",
+    "main.d5a05241.css.map": "/youtube-clone/static/css/main.d5a05241.css.map",
+    "main.b745f7fe.js.map": "/youtube-clone/static/js/main.b745f7fe.js.map",
+    "453.419a5d54.chunk.js.map": "/youtube-clone/static/js/453.419a5d54.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d5a05241.css",
+    "static/js/main.b745f7fe.js"
+  ]
+}
